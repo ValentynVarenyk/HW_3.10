@@ -4,7 +4,7 @@
 const numbers = [1, 5, 8, 12, 3, 15, 7, 20];
 const words = ['кіт', 'собака', 'миша', 'папуга', 'хомяк'];
 
-function countItems(array, condition) {
+const countItems = function(array, condition) {
   let count = 0;
 
   for (const element of array) {
@@ -14,11 +14,19 @@ function countItems(array, condition) {
   }
 
   return count;
-}
+};
 
-const isEven = num => num % 2 === 0;
-const isLarge = num => num > 10;
-const isShort = word => word.length <= 3;
+const isEven = function(num) {
+  return num % 2 === 0;
+};
+
+const isLarge = function(num) {
+  return num > 10;
+};
+
+const isShort = function(word) {
+  return word.length <= 3;
+};
 
 console.log('Парних чисел:', countItems(numbers, isEven));
 console.log('Чисел більше 10:', countItems(numbers, isLarge));
